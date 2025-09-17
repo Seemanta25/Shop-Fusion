@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "43341084727",
+    "project_id": "shop-fusion-69401",
+    "storage_bucket": "shop-fusion-69401.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43341084727:android:00f441adb214d0e9bbe7b2",
+        "android_client_info": {
+          "package_name": "com.creativeitinstitute.shopfusion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARW8ohf2J38BxUzLYjf1uWrvUxeeole30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
